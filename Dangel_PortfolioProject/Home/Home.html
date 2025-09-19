@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Website</title>
+
+  <!-- i separate the css file from my html file so i link it and call it here -->
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header>   
+    <nav>
+      <select>
+<option >  <a href="#about">About </a> </option>
+<option> <a href="#Skills">Skills</a> </option>
+          <option> <a href="#projects">Projects</a> </option>
+          </select>
+    </nav>  
+  </header>
+
+<div id="about">
+  <div class="about">
+   <p>
+     
+    <img src="akil.jpg"  alt="Profile Picture" class="profile-picture">
+    </p>
+    
+  <div id="name">
+    
+  <div>
+  <p>Akil Cyrylle Dangel</p>
+    <p>Bohol, Philippines</p>
+  <p>Web Designer</p>
+  <div class="contact-row">
+       
+  </div>
+  
+  </div>
+  </div>
+  </div>
+  
+  <hr>
+    <div class="content-row">
+    <div class="content-left">
+     <div class="section-box">
+       <h4>About Me</h4>
+       <p>Hi, I'm Akil Cyrylle, a passionate web designer focused on crafting clean, modern, and user‑friendly interfaces. I enjoy turning ideas into engaging digital experiences through thoughtful layout, color, and typography.</p>
+       <p>I collaborate closely with clients to understand goals and deliver designs that balance visual appeal with usability, accessibility, and performance.</p>
+     </div>
+     <div class="section-box">
+       <h2>Skills</h2>
+       <p>Skilled in creating responsive layouts, consistent visual systems, and scalable design components. Comfortable with wireframing, prototyping, and asset preparation for development. Tools I use often include Canva for quick visuals, Photoshop for image work, and Figma for structured UI design.</p>
+       <h4>Tools</h4>
+
+       <!-- The progress of this is that the images will now have link to thier respective websites-->
+       <div style="display:flex; align-items:center; gap:24px; margin: 6px 0 10px;">
+         <a href="https://www.canva.com/" target="_blank" rel="noopener noreferrer" title="Open Canva">
+           <img src="canva.jpeg"  alt="canva" style="width:100px; height:100px; border-radius: 10%">
+         </a>
+         <a href="https://www.adobe.com/products/photoshop.html" target="_blank" rel="noopener noreferrer" title="Open Adobe Photoshop">
+           <img src="ps.png"  alt="photoshop" style="width:100px; height:100px; border-radius: 10%">
+         </a>
+         <a href="https://www.figma.com/" target="_blank" rel="noopener noreferrer" title="Open Figma">
+           <img src="figma.png"  alt="figma" style="width:100px; height:100px; border-radius: 10%">
+         </a>
+      </div>
+
+
+      <!-- i also add this percent bars using div's i search it on tiktok then i see some portfolio there is like this bars so i copy it and apply to my code -->
+      <div class="tool-list">
+        <div class="tool-skill">
+          <div class="label"><p>Canva</p><p>100%</p></div>
+          <div class="bar"><div class="fill" style="width:100%"></div></div>
+        </div>
+        <div class="tool-skill">
+          <div class="label"><p>Photoshop</p><p>80%</p></div>
+          <div class="bar"><div class="fill" style="width:80%"></div></div>
+        </div>
+        <div class="tool-skill">
+          <div class="label"><p>Figma</p><p>50%</p></div>
+          <div class="bar"><div class="fill" style="width:50%"></div></div>
+        </div>
+      </div>
+     </div>
+    </div>
+    
+    <div class="content-right">
+    <div class="projects section-box">
+      <h2>Projects</h2>
+      <ul class="project-list">
+        
+          <img src="trendwear.jpg" alt="TrendWear Apparel Website preview" style="width: 100px; height: 100px; border-radius: 10px;">
+          <strong>TrendWear Apparel Website</strong>
+          <p>Designed a visually appealing, user‑friendly e‑commerce site to showcase fashion collections, with clean product pages and easy navigation.</p>
+        
+        
+          <img src="cafesale.jpg" alt="Cafe Point of Sale Website preview" style="width: 100px; height: 100px; border-radius: 10px;">
+          <strong>Cafe Point of Sale Website</strong>
+          <p>Built a POS web app for a cafe to streamline ordering, transactions, and inventory, focusing on simple flows and readable UI.</p>
+        
+        
+          <img src="chat-app.png" alt="Chatbot App preview" style="width: 100px; height: 100px; border-radius: 10px;">
+          <strong>Chatbot App</strong>
+          <p>Created a real‑time chat application enabling users to communicate seamlessly, emphasizing clarity, responsiveness, and accessibility.</p>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    <footer>
+      <div class="footer-contact">
+        <p><img src="email.png" alt="email" style="width:40px;height:40px;vertical-align:middle;"><a href="mailto: akilcyrylle@gmail.com">akilcyrylle@gmail.com</a></p>
+        <p><img src="github.png" alt="github" style="width:40px;height:40px;vertical-align:middle;"><a href="https://github.com/AKILCDE" target="_blank" rel="noopener noreferrer">github.com/AKILCDE</a></p>
+        <p><img src="facebook.png" alt="facebook" style="width:35px;height:35px;vertical-align:middle;margin-right:6px;"><a href="https://www.facebook.com/ak.il.925293">facebook.com</a></p>
+      </div>
+      <form class="footer-form" onsubmit="event.preventDefault(); alert('Message sent!');">
+        <input class="footer-input" type="text" placeholder="Write a message...">
+        <button class="footer-btn" type="submit">Send</button>
+      </form>
+    </footer>
+    
+</body>
+</html>

@@ -1,0 +1,196 @@
+body{
+ 
+    background-image:linear-gradient(70deg,black, red);
+    font-family: Arial, sans-serif;
+    color:rgba(255, 255, 255, 0.801);
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    
+  }
+
+  
+  
+  .profile-picture {
+    width: 100px;
+    height: 100px;
+    border-radius: 20%;
+    position: relative;
+    top:0px;
+    
+  }
+  footer{
+    text-align: center;
+    font-family: Sans-Serif;
+    margin-top: auto;
+    margin-bottom: 0;
+    padding: 12px 0 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  footer h6, footer p{
+    margin: 0;
+  }
+  nav{
+    position:absolute;
+    top:1;
+    right:0;
+    display: flex;
+    gap:12px
+  
+  }
+  
+  class{
+    position:relative;
+    top:20px;
+  }
+  
+  p{
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 8px 0;
+  }
+  h2{
+    font-size: 20px;
+    margin: 8px 0 6px;
+  }
+  h4{
+    font-size: 16px;
+    margin: 10px 0 6px;
+    opacity: 0.9;
+  }
+  a{
+    color: #ffd4d4;
+  }
+  .tool-list{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 360px;
+  }
+  .tool-skill{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .tool-skill .label{
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    opacity: 0.95;
+  }
+  .tool-skill .bar{
+    height: 6px;
+    background: rgba(255,255,255,0.25);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  .tool-skill .fill{
+    height: 100%;
+    background: #ffd4d4;
+    width: 0;
+  }
+  .about{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  #name{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .contact-row{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .contact-row p{
+    margin: 0;
+  }
+  .p1{
+    display:flex;
+    flex-direction: column;
+    
+  }
+  .content-row{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+  }
+  .content-left{
+    flex: 1;
+  }
+  .projects{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+  }
+  .content-right{
+    flex: 1;
+  }
+  .content-left p + h2{
+    margin-top: 16px;
+  }
+  .project-list{
+    list-style: disc inside;
+    margin: 6px 0 0;
+    padding: 0;
+  }
+  .project-list li{
+    margin-bottom: 14px;
+  }
+  .project-list p{
+    margin: 4px 0 0;
+    font-size: 13px;
+    opacity: 0.95;
+  }
+  .project-list img{
+    width: 220px;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+    margin-bottom: 6px;
+  }
+  .section-box{
+    background: rgba(0,0,0,0.25);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 20px;
+    padding: 12px 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    margin: 10px 0;
+  }
+  .footer-contact{
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .footer-form{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+  .footer-input{
+    width: 260px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(0,0,0,0.25);
+    color: #fff;
+  }
+  .footer-btn{
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.4);
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+    cursor: pointer;
+  }
